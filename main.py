@@ -16,8 +16,10 @@ def multiply(x, y):
 
 #Need to define divide function.
 def divide (x,y):
-    print x/y
-    return x/y
+    if x == 0:
+        print x/y
+        return x/y
+    return 0
 
 print("Calculator started.")
 
