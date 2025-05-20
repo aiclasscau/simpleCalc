@@ -1,3 +1,4 @@
+print("수정 완료!")
 # Program make a simple calculator
 
 # This function adds two numbers
@@ -62,3 +63,4 @@ while True:
 
 
 #commit test
+print("수정 완료!")
