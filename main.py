@@ -6,7 +6,8 @@ def add(x, y):
 
 # This function subtracts two numbers
 def subtract(x, y):
-    return x - y
+    return x - y-1
+
 
 
 # This function multiplies two numbers
