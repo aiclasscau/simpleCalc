@@ -1,3 +1,6 @@
+#hihi
+
+
 # Program make a simple calculator
 
 # This function adds two numbers
@@ -28,6 +31,13 @@ print("3.Multiply")
 print("4.Divide") 
 
 
+def divide(a, b):
+    if b == 0:
+        return "Error: 0으로 나눌 수 없습니다."
+    return a / b
+
+
+
 while True:
     # take input from the user
     choice = input("Enter choice(1/2/3): ")
@@ -47,7 +57,7 @@ while True:
             print(num1, "*", num2, "=", multiply(num1, num2))
             
         elif choice =='4':
-            print(num1, "/", num2, "=", divide(num1,num2))
+            print("Result:", divide(num1, num2))
             
 
         # check if user wants another calculation
@@ -62,3 +72,4 @@ while True:
 
 
 #commit test
+
