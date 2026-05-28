@@ -14,10 +14,11 @@ def multiply(x, y):
     print x*y
     return x * y
 
-#Need to define divide function.
+#This function divides two numbers
 def divide (x,y):
-    print x/y
-    return x/y
+    if y=0:
+       return "Error: division by zero"
+    return x / y
 
 print("Calculator started.")
 
@@ -30,7 +31,7 @@ print("4.Divide")
 
 while True:
     # take input from the user
-    choice = input("Enter choice(1/2/3): ")
+    choice = input("Enter choice(1/2/3/4): ")
 
     # check if choice is one of the four options
     if choice in ('1', '2', '3', '4'):
